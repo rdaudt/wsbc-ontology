@@ -1,0 +1,1959 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix wsbc: <https://example.org/semantica-ke/site/draft-b#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+wsbc:AccidentFund a owl:Class ;
+    rdfs:label "accident fund"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "The pool of money held by the Board to fund workers' compensation."@en .
+
+wsbc:AdministrativeControl a owl:Class ;
+    rdfs:label "administrative control"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A control that reduces exposure through work scheduling, procedures or practices."@en .
+
+wsbc:Asbestos a owl:Class ;
+    rdfs:label "asbestos"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A group of fibrous minerals whose airborne fibres are a health hazard when released and inhaled."@en .
+
+wsbc:AsbestosAbatementWork a owl:Class ;
+    rdfs:label "asbestos abatement work"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "Work that removes, encapsulates or otherwise controls asbestos-containing materials to reduce worker exposure."@en .
+
+wsbc:AsbestosContainingMaterial a owl:Class ;
+    rdfs:label "asbestos-containing material"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A material determined or treated as containing asbestos, which may release fibres if disturbed."@en .
+
+wsbc:AtmosphericTesting a owl:Class ;
+    rdfs:label "atmospheric testing"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "Measurement of the concentration of gases, dusts and oxygen in the air of a work area."@en .
+
+wsbc:BiologicalAgent a owl:Class ;
+    rdfs:label "biological agent"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A biological organism or material, including human pathogens, that can harm workers."@en .
+
+wsbc:BiologicalSafetyCabinet a owl:Class ;
+    rdfs:label "biological safety cabinet"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:LaboratoryEquipment ;
+    skos:definition "A ventilated, HEPA-filtered cabinet used in laboratories to contain biological agents."@en .
+
+wsbc:Blaster a owl:Class ;
+    rdfs:label "blaster"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker certified to carry out blasting operations using explosives."@en .
+
+wsbc:BlasterCertificate a owl:Class ;
+    rdfs:label "blaster's certificate"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Certification ;
+    skos:definition "A credential issued or accepted by the Board that authorizes a person to conduct blasting operations."@en .
+
+wsbc:BoardOfDirectors a owl:Class ;
+    rdfs:label "board of directors"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "The governing body of the Board that sets policy and supervises its direction."@en .
+
+wsbc:BoomTruck a owl:Class ;
+    rdfs:label "boom truck"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HoistingEquipment ;
+    skos:definition "A truck fitted with a boom used for lifting and placing loads."@en .
+
+wsbc:Carcinogen a owl:Class ;
+    rdfs:label "carcinogen"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A substance that can cause cancer."@en .
+
+wsbc:CeilingLimit a owl:Class ;
+    rdfs:label "ceiling limit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ExposureLimit ;
+    skos:definition "An exposure limit for airborne concentration that must not be exceeded at any time."@en .
+
+wsbc:CompressedAirCylinder a owl:Class ;
+    rdfs:label "compressed air cylinder"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A pressure vessel holding breathing air for use with breathing apparatus, subject to inspection and testing."@en .
+
+wsbc:ConstructionProject a owl:Class ;
+    rdfs:label "construction project"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "Erection, alteration, repair, demolition, excavation or similar work treated as construction under the regulation."@en .
+
+wsbc:Containment a owl:Class ;
+    rdfs:label "containment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "An enclosure or barrier, such as a glove bag or enclosed work area, that prevents release of contaminants."@en .
+
+wsbc:CraneOperator a owl:Class ;
+    rdfs:label "crane operator"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:EquipmentOperator ;
+    skos:definition "A worker who operates a crane or other equipment in a hoisting or lifting application."@en .
+
+wsbc:DangerousTree a owl:Class ;
+    rdfs:label "dangerous tree"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A tree that is a hazard to a worker because of its location, lean, damage or deterioration."@en .
+
+wsbc:Dependant a owl:Class ;
+    rdfs:label "dependant"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A person who relied on a worker for financial support and may be entitled to compensation if the worker dies."@en .
+
+wsbc:Detonator a owl:Class ;
+    rdfs:label "detonator"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Explosive ;
+    skos:definition "A device used to initiate an explosive charge, which must be stored and handled separately from other explosives."@en .
+
+wsbc:DiveSite a owl:Class ;
+    rdfs:label "dive site"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Workplace ;
+    skos:definition "The worksite location where a diving operation is conducted and where required equipment and records are kept."@en .
+
+wsbc:Diver a owl:Class ;
+    rdfs:label "diver"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who works underwater in an occupational diving operation."@en .
+
+wsbc:DivingEquipment a owl:Class ;
+    rdfs:label "diving equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Apparatus and gear used by divers or at a dive site, such as breathing apparatus and umbilicals."@en .
+
+wsbc:DrillingRig a owl:Class ;
+    rdfs:label "drilling rig"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A structure and associated equipment, including a mast or derrick, used to drill wells."@en .
+
+wsbc:ElectricalEquipment a owl:Class ;
+    rdfs:label "electrical equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Apparatus, wiring and appliances designed or used for generating, transmitting, supplying or using electrical energy."@en .
+
+wsbc:ElectricalHazard a owl:Class ;
+    rdfs:label "electrical hazard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A condition involving energized electrical equipment or conductors that may harm workers."@en .
+
+wsbc:ElevatingWorkPlatform a owl:Class ;
+    rdfs:label "elevating work platform"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkPlatform ;
+    skos:definition "A mobile work platform, such as a scissor lift, that raises workers to elevated work positions."@en .
+
+wsbc:EngineeringControl a owl:Class ;
+    rdfs:label "engineering control"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A control that reduces exposure by changing the physical workplace, equipment or process."@en .
+
+wsbc:ExplosivesTransportation a owl:Class ;
+    rdfs:label "explosives transportation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "The movement of explosives by vehicle, subject to requirements for containers, vehicle condition and separation."@en .
+
+wsbc:FallArrestSystem a owl:Class ;
+    rdfs:label "fall arrest system"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:FallProtectionSystem ;
+    skos:definition "A personal fall protection system that stops a worker's fall after it has begun."@en .
+
+wsbc:FallProtectionPlan a owl:Class ;
+    rdfs:label "fall protection plan"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A written plan describing the fall protection measures and procedures to be used at a work site."@en .
+
+wsbc:FallRestraintSystem a owl:Class ;
+    rdfs:label "fall restraint system"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:FallProtectionSystem ;
+    skos:definition "A personal fall protection system that prevents a worker from reaching a position from which a fall could occur."@en .
+
+wsbc:Faller a owl:Class ;
+    rdfs:label "faller"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who fells trees and must be qualified and work within documented capabilities."@en .
+
+wsbc:FireExtinguisher a owl:Class ;
+    rdfs:label "fire extinguisher"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Portable equipment containing an extinguishing agent for fighting fires."@en .
+
+wsbc:Firefighter a owl:Class ;
+    rdfs:label "firefighter"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker engaged in firefighting duties for a fire department or industrial fire brigade."@en .
+
+wsbc:FirstAid a owl:Class ;
+    rdfs:label "first aid"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "Treatment of an injured worker and preparation of that worker for transport."@en .
+
+wsbc:FirstAidAttendant a owl:Class ;
+    rdfs:label "first aid attendant"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A trained worker who provides first aid treatment to injured or ill workers."@en .
+
+wsbc:ForestryOperation a owl:Class ;
+    rdfs:label "forestry operation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "Work related to silviculture and harvesting trees, including activities with similar hazards and work processes."@en .
+
+wsbc:FumeHood a owl:Class ;
+    rdfs:label "fume hood"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:LaboratoryEquipment ;
+    skos:definition "A ventilated laboratory enclosure that captures and exhausts hazardous fumes and vapours."@en .
+
+wsbc:Guard a owl:Class ;
+    rdfs:label "guard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Safeguard ;
+    skos:definition "A physical barrier that prevents contact with moving or hazardous parts of equipment."@en .
+
+wsbc:Guardrail a owl:Class ;
+    rdfs:label "guardrail"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:FallProtectionSystem ;
+    skos:definition "A barrier of top and intermediate rails installed at the edge of a work surface to prevent falls."@en .
+
+wsbc:HandArmVibrationSyndrome a owl:Class ;
+    rdfs:label "hand-arm vibration syndrome"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:OccupationalDisease ;
+    skos:definition "A set of vascular, nerve and musculoskeletal disorders of the upper extremities caused by hand-arm vibration."@en .
+
+wsbc:Harness a owl:Class ;
+    rdfs:label "harness"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:FallProtectionEquipment ;
+    skos:definition "A body-worn piece of equipment used to support or secure a person during fall protection or rescue."@en .
+
+wsbc:HazardousWaste a owl:Class ;
+    rdfs:label "hazardous waste"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "Waste generated at a workplace that has hazardous properties and requires safe storage and handling."@en .
+
+wsbc:HealthAndSafetyProgram a owl:Class ;
+    rdfs:label "health and safety program"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A workplace system of policies and procedures for managing health and safety."@en .
+
+wsbc:HealthCareBenefit a owl:Class ;
+    rdfs:label "health care benefit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:CompensationBenefit ;
+    skos:definition "A benefit covering medical services and supplies to treat a work injury."@en .
+
+wsbc:HealthCareProvider a owl:Class ;
+    rdfs:label "health care provider"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "A physician, practitioner, clinic or hospital that assesses or treats an injured worker."@en .
+
+wsbc:HearingProtection a owl:Class ;
+    rdfs:label "hearing protection"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "Protective devices worn to reduce the noise reaching a worker's ears."@en .
+
+wsbc:HeatStress a owl:Class ;
+    rdfs:label "heat stress"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A condition in which a worker's body gains more heat than it can dissipate, risking injury or illness."@en .
+
+wsbc:HierarchyOfControls a owl:Class ;
+    rdfs:label "hierarchy of controls"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A ranked order of hazard control methods, from most to least effective, with personal protective equipment as a last resort."@en .
+
+wsbc:HighVisibilityApparel a owl:Class ;
+    rdfs:label "high-visibility apparel"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "Clothing such as a safety vest worn so that workers can be easily seen by others."@en .
+
+wsbc:Hoist a owl:Class ;
+    rdfs:label "hoist"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HoistingEquipment ;
+    skos:definition "A mechanical device used to lift and lower loads by means of a rope, chain or similar line."@en .
+
+wsbc:IgnitionSource a owl:Class ;
+    rdfs:label "ignition source"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A source of heat or energy, such as a spark or static electricity, that can start a fire."@en .
+
+wsbc:InjuredWorker a owl:Class ;
+    rdfs:label "injured worker"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who has suffered a work-related injury or occupational disease and may be entitled to compensation and rehabilitation."@en .
+
+wsbc:InjuryReport a owl:Class ;
+    rdfs:label "injury report"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A report of a work injury or illness submitted to start a claim."@en .
+
+wsbc:InspectionReport a owl:Class ;
+    rdfs:label "inspection report"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A record of the findings of a workplace inspection, which may include orders."@en .
+
+wsbc:IonizingRadiation a owl:Class ;
+    rdfs:label "ionizing radiation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "Energy emitted by radioactive substances or x-ray equipment, as particles or waves, that can harm body tissues."@en .
+
+wsbc:JointHealthAndSafetyCommittee a owl:Class ;
+    rdfs:label "joint health and safety committee"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "A group of employer and worker representatives that participates in health and safety activities at a workplace."@en .
+
+wsbc:Laboratory a owl:Class ;
+    rdfs:label "laboratory"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Workplace ;
+    skos:definition "A room, building or area equipped for research, testing, experiments or preparation of products in the natural sciences."@en .
+
+wsbc:Ladder a owl:Class ;
+    rdfs:label "ladder"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A portable or fixed climbing device with rungs or steps used to reach elevated positions."@en .
+
+wsbc:LiftTruck a owl:Class ;
+    rdfs:label "lift truck"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:MobileEquipment ;
+    skos:definition "A powered industrial truck, such as a forklift or telehandler, designed to lift, carry and stack loads."@en .
+
+wsbc:MagazineArticle a owl:Class ;
+    rdfs:label "magazine article"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:GeneralSiteInformation ;
+    skos:definition "A feature article published in WorkSafe Magazine on the website."@en .
+
+wsbc:MaintenanceActivity a owl:Class ;
+    rdfs:label "maintenance activity"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "Servicing, repair or tool-change work performed on machinery or equipment."@en .
+
+wsbc:Manufacturer a owl:Class ;
+    rdfs:label "manufacturer"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "The original maker of equipment, who supplies identification, manuals and rated capacity information."@en .
+
+wsbc:MobileCrane a owl:Class ;
+    rdfs:label "mobile crane"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Crane ;
+    skos:definition "A crane mounted on a carrier that can be moved from place to place."@en .
+
+wsbc:MultipleEmployerWorkplace a owl:Class ;
+    rdfs:label "multiple-employer workplace"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Workplace ;
+    skos:definition "A workplace where workers of two or more employers are engaged in work at the same time."@en .
+
+wsbc:MusculoskeletalInjury a owl:Class ;
+    rdfs:label "musculoskeletal injury"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceInjury ;
+    skos:definition "An injury or disorder of muscles, tendons, ligaments, nerves or joints, often associated with ergonomic risk factors."@en .
+
+wsbc:OilAndGasOperation a owl:Class ;
+    rdfs:label "oil and gas operation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "An industrial activity involving exploration, drilling, servicing, production or transport of oil and gas."@en .
+
+wsbc:OnlinePlatformWorker a owl:Class ;
+    rdfs:label "online platform worker"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who performs prescribed work, such as delivery or passenger transportation, arranged through an online platform."@en .
+
+wsbc:OperatorCertification a owl:Class ;
+    rdfs:label "operator certification"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Certification ;
+    skos:definition "A credential attesting that an operator meets the requirements to operate specified equipment."@en .
+
+wsbc:OxygenDeficientAtmosphere a owl:Class ;
+    rdfs:label "oxygen-deficient atmosphere"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousAtmosphere ;
+    skos:definition "An atmosphere with too little oxygen to safely support breathing."@en .
+
+wsbc:PayrollReport a owl:Class ;
+    rdfs:label "payroll report"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A report in which an employer declares its payroll for a reporting period to WorkSafeBC."@en .
+
+wsbc:Pesticide a owl:Class ;
+    rdfs:label "pesticide"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A substance used to control pests, whose handling and application expose workers to health risks."@en .
+
+wsbc:PracticeDirective a owl:Class ;
+    rdfs:label "assessment practice directive"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Policy ;
+    skos:definition "A policy-level document setting out how assessment policy is applied in practice."@en .
+
+wsbc:PrimeMover a owl:Class ;
+    rdfs:label "prime mover"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:MobileEquipment ;
+    skos:definition "A self-propelled machine, such as a tractor or excavator, that powers movement or attached equipment."@en .
+
+wsbc:ProfessionalEngineer a owl:Class ;
+    rdfs:label "professional engineer"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:QualifiedPerson ;
+    skos:definition "A registered engineering professional who designs or certifies plans and equipment for a worksite."@en .
+
+wsbc:ProtectiveClothing a owl:Class ;
+    rdfs:label "protective clothing"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "Garments such as coats, pants, hoods and gloves worn to protect a worker from hazards such as heat and fire."@en .
+
+wsbc:QualifiedWorker a owl:Class ;
+    rdfs:label "qualified worker"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker with the knowledge and competence required to perform specified work, such as work on energized equipment."@en .
+
+wsbc:Rehabilitation a owl:Class ;
+    rdfs:label "rehabilitation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "Services and activities that help an injured worker recover and return to work."@en .
+
+wsbc:ReturnToWork a owl:Class ;
+    rdfs:label "return to work"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "The process of an injured worker resuming employment following injury or illness."@en .
+
+wsbc:ReviewOfficer a owl:Class ;
+    rdfs:label "review officer"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "An official who conducts reviews of Board decisions and issues review decisions."@en .
+
+wsbc:RolloverProtectiveStructure a owl:Class ;
+    rdfs:label "rollover protective structure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ProtectiveStructure ;
+    skos:definition "A protective structure fitted to mobile equipment to protect the operator in the event of a rollover."@en .
+
+wsbc:Rope a owl:Class ;
+    rdfs:label "rope"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A flexible cord-like piece of equipment used for suspension, lifelines or belay."@en .
+
+wsbc:RopeAccessSystem a owl:Class ;
+    rdfs:label "rope access system"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:FallProtectionSystem ;
+    skos:definition "A system of ropes and associated equipment used to move a person to, from or at a work location and to arrest a fall."@en .
+
+wsbc:SafetyDevice a owl:Class ;
+    rdfs:label "safety device"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Safeguard ;
+    skos:definition "A device that prevents or limits hazardous conditions, such as boom stops or overload prevention systems."@en .
+
+wsbc:SafetyHeadgear a owl:Class ;
+    rdfs:label "safety headgear"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "A helmet or similar head covering worn to protect a worker's head from injury."@en .
+
+wsbc:Scaffold a owl:Class ;
+    rdfs:label "scaffold"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkPlatform ;
+    skos:definition "A temporary elevated structure that supports workers and materials during construction or maintenance work."@en .
+
+wsbc:SelfContainedBreathingApparatus a owl:Class ;
+    rdfs:label "self-contained breathing apparatus"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Respirator ;
+    skos:definition "A respirator that supplies breathable air from a portable source to a wearer in a contaminated or oxygen-deficient atmosphere."@en .
+
+wsbc:ShortTermExposureLimit a owl:Class ;
+    rdfs:label "short-term exposure limit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ExposureLimit ;
+    skos:definition "An exposure limit on the average airborne concentration of a substance over a short period, usually fifteen minutes."@en .
+
+wsbc:SuitableWork a owl:Class ;
+    rdfs:label "suitable work"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "Work that an injured worker is able to perform safely given their injury and capabilities."@en .
+
+wsbc:SupplierLabel a owl:Class ;
+    rdfs:label "supplier label"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardLabel ;
+    skos:definition "A standardized label provided by the supplier of a hazardous product."@en .
+
+wsbc:TimeWeightedAverageLimit a owl:Class ;
+    rdfs:label "8-hour time-weighted average limit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ExposureLimit ;
+    skos:definition "An exposure limit on the average airborne concentration of a substance over an eight-hour work shift."@en .
+
+wsbc:TowerCrane a owl:Class ;
+    rdfs:label "tower crane"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Crane ;
+    skos:definition "A crane with a boom mounted on a tall fixed or supported tower structure."@en .
+
+wsbc:TrafficControlPerson a owl:Class ;
+    rdfs:label "traffic control person"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who directs road traffic around a work zone on or near a roadway."@en .
+
+wsbc:TrafficControlPlan a owl:Class ;
+    rdfs:label "traffic control plan"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A planned set of measures and procedures for managing traffic at a work zone."@en .
+
+wsbc:UndergroundWorking a owl:Class ;
+    rdfs:label "underground working"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Workplace ;
+    skos:definition "A tunnel, shaft or other excavation below the surface in which workers carry out work."@en .
+
+wsbc:Union a owl:Class ;
+    rdfs:label "union"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "An organization representing workers in labour relations with employers."@en .
+
+wsbc:Vehicle a owl:Class ;
+    rdfs:label "vehicle"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A motorized conveyance used to transport workers, equipment or materials."@en .
+
+wsbc:WageLossBenefit a owl:Class ;
+    rdfs:label "wage-loss benefit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:CompensationBenefit ;
+    skos:definition "A payment made to a worker who loses pay because of a work-related injury or illness."@en .
+
+wsbc:WarningSign a owl:Class ;
+    rdfs:label "warning sign"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Safeguard ;
+    skos:definition "A conspicuous sign placed to alert workers to a hazard such as energized equipment."@en .
+
+wsbc:WorkerHealthAndSafetyRepresentative a owl:Class ;
+    rdfs:label "worker health and safety representative"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who represents workers on health and safety matters, including participation in inspections."@en .
+
+wsbc:WorkersCompensationBoard a owl:Class ;
+    rdfs:label "Workers' Compensation Board"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "The statutory corporation that administers the workers' compensation system and occupational health and safety in British Columbia."@en .
+
+wsbc:WorkplaceLabel a owl:Class ;
+    rdfs:label "workplace label"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardLabel ;
+    skos:definition "A label giving product identifier, safe handling information and an SDS reference, used when a supplier label is absent or unusable."@en .
+
+wsbc:WorkplaceViolence a owl:Class ;
+    rdfs:label "workplace violence"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "Violence or threats directed toward workers in the course of their work."@en .
+
+wsbc:affiliatedWith a owl:ObjectProperty ;
+    rdfs:label "affiliated with"@en ;
+    rdfs:domain wsbc:AwardRecipient ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ResearchOrganization ;
+    skos:definition "Links an award recipient to the organization with which they are associated."@en .
+
+wsbc:alignsWithPriority a owl:ObjectProperty ;
+    rdfs:label "aligns with priority"@en ;
+    rdfs:domain wsbc:ResearchProject ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ResearchPriority ;
+    skos:definition "Links a research project to a WorkSafeBC research priority it addresses."@en .
+
+wsbc:appealsDecision a owl:ObjectProperty ;
+    rdfs:label "appeals decision"@en ;
+    rdfs:domain wsbc:Appeal ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:BoardDecision ;
+    skos:definition "Links an appeal to the Board decision under appeal."@en .
+
+wsbc:applicationDeadline a owl:DatatypeProperty ;
+    rdfs:label "application deadline"@en ;
+    rdfs:domain wsbc:GeneralSiteInformation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:date ;
+    skos:definition "The closing date for submitting applications for a funding opportunity."@en .
+
+wsbc:appliesToEquipment a owl:ObjectProperty ;
+    rdfs:label "applies to equipment"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Equipment ;
+    skos:definition "Links web content to a kind of equipment whose requirements it addresses."@en .
+
+wsbc:appliesToIndustry a owl:ObjectProperty ;
+    rdfs:label "applies to industry"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Industry ;
+    skos:definition "Links web content to the industry for which it is relevant or recommended."@en .
+
+wsbc:appliesToMachinery a owl:ObjectProperty ;
+    rdfs:label "applies to machinery"@en ;
+    rdfs:domain wsbc:LockoutProcedure ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Machinery ;
+    skos:definition "Links a lockout procedure to the machinery it protects workers from."@en .
+
+wsbc:appliesToRole a owl:ObjectProperty ;
+    rdfs:label "applies to role"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:PersonRole ;
+    skos:definition "Links web content to a person or role whose duties or entitlements it addresses."@en .
+
+wsbc:appliesToWorkplace a owl:ObjectProperty ;
+    rdfs:label "applies to workplace"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Workplace ;
+    skos:definition "Links web content to the kind of workplace to which it applies."@en .
+
+wsbc:awardAmount a owl:DatatypeProperty ;
+    rdfs:label "award amount"@en ;
+    rdfs:domain wsbc:ResearchGrantAward ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The monetary value of an award in Canadian dollars."@en .
+
+wsbc:awardYear a owl:DatatypeProperty ;
+    rdfs:label "award year"@en ;
+    rdfs:domain wsbc:ResearchGrantAward ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:integer ;
+    skos:definition "The year in which a research grant award was made."@en .
+
+wsbc:casNumber a owl:DatatypeProperty ;
+    rdfs:label "CAS number"@en ;
+    rdfs:domain wsbc:HazardousSubstance ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The Chemical Abstracts Service registry number identifying a substance."@en .
+
+wsbc:causesHealthEffect a owl:ObjectProperty ;
+    rdfs:label "causes health effect"@en ;
+    rdfs:domain wsbc:Hazard ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:HealthEffect ;
+    skos:definition "Links a hazard to a health effect that exposure to it may cause."@en .
+
+wsbc:causesInjury a owl:ObjectProperty ;
+    rdfs:label "causes injury"@en ;
+    rdfs:domain wsbc:Hazard ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:WorkplaceInjury ;
+    skos:definition "Links a hazard to a workplace injury it can result in."@en .
+
+wsbc:conductedBy a owl:ObjectProperty ;
+    rdfs:label "conducted by"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:IncidentInvestigation wsbc:WorkplaceInspection ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:PreventionOfficer ;
+    skos:definition "Links a workplace inspection or investigation to the prevention officer who carries it out."@en .
+
+wsbc:contactEmail a owl:DatatypeProperty ;
+    rdfs:label "contact email"@en ;
+    rdfs:domain wsbc:GeneralSiteInformation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The email address listed for contacting a service or provider."@en .
+
+wsbc:contactPhone a owl:DatatypeProperty ;
+    rdfs:label "contact phone"@en ;
+    rdfs:domain wsbc:GeneralSiteInformation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The telephone number listed for contacting a service or provider."@en .
+
+wsbc:containsQuotedRegulation a owl:ObjectProperty ;
+    rdfs:label "contains quoted regulation"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:GeneralSiteInformation wsbc:Guideline wsbc:Policy ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:QuotedRegulation ;
+    skos:definition "Links a non-legislative page to a passage of legislative text that it reproduces."@en .
+
+wsbc:controlsContaminant a owl:ObjectProperty ;
+    rdfs:label "controls contaminant"@en ;
+    rdfs:domain wsbc:VentilationSystem ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:AirborneContaminant ;
+    skos:definition "Links a ventilation system to the airborne contaminant it controls."@en .
+
+wsbc:controlsHazard a owl:ObjectProperty ;
+    rdfs:label "controls hazard"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:ControlMeasure wsbc:FallProtectionSystem wsbc:Safeguard ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Hazard ;
+    skos:definition "Links a control measure, safeguard or protective system to a hazard that it controls or reduces."@en .
+
+wsbc:designatesPrimeContractor a owl:ObjectProperty ;
+    rdfs:label "designates prime contractor"@en ;
+    rdfs:domain wsbc:Owner ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:PrimeContractor ;
+    skos:definition "Links an owner to the prime contractor it designates for a workplace."@en .
+
+wsbc:effectiveDate a owl:DatatypeProperty ;
+    rdfs:label "effective date"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:date ;
+    skos:definition "The date on which a policy, amendment or duty comes into force."@en .
+
+wsbc:employsWorker a owl:ObjectProperty ;
+    rdfs:label "employs worker"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Contractor wsbc:Employer ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Worker ;
+    skos:definition "Links an employer or contractor to a worker whom it employs."@en .
+
+wsbc:focusesOnOccupation a owl:ObjectProperty ;
+    rdfs:label "focuses on occupation"@en ;
+    rdfs:domain wsbc:ResearchProject ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:WorkerOccupation ;
+    skos:definition "Links a research project to the worker occupation it concerns."@en .
+
+wsbc:formNumber a owl:DatatypeProperty ;
+    rdfs:label "form number"@en ;
+    rdfs:domain wsbc:GeneralSiteInformation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The identifier of a WorkSafeBC form referenced by the content."@en .
+
+wsbc:fundsProject a owl:ObjectProperty ;
+    rdfs:label "funds project"@en ;
+    rdfs:domain wsbc:ResearchGrantAward ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ResearchProject ;
+    skos:definition "Links a research grant award to the research project it funds."@en .
+
+wsbc:hasAtmosphere a owl:ObjectProperty ;
+    rdfs:label "has atmosphere"@en ;
+    rdfs:domain wsbc:ConfinedSpace ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:HazardousAtmosphere ;
+    skos:definition "Links a confined space to a hazardous atmosphere it may contain."@en .
+
+wsbc:hasAwardRecipient a owl:ObjectProperty ;
+    rdfs:label "has award recipient"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:ResearchGrantAward wsbc:ResearchProject ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:AwardRecipient ;
+    skos:definition "Links a research grant award or project to the person who received the funding."@en .
+
+wsbc:hasClassificationUnit a owl:ObjectProperty ;
+    rdfs:label "has classification unit"@en ;
+    rdfs:domain wsbc:Employer ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ClassificationUnit ;
+    skos:definition "Links an employer to its classification unit for assessment purposes."@en .
+
+wsbc:hasComponent a owl:ObjectProperty ;
+    rdfs:label "has component"@en ;
+    rdfs:domain wsbc:FallProtectionSystem ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Equipment ;
+    skos:definition "Links a system to an equipment item that forms part of it."@en .
+
+wsbc:hasEligibilityCriterion a owl:ObjectProperty ;
+    rdfs:label "has eligibility criterion"@en ;
+    rdfs:domain wsbc:GeneralSiteInformation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:EligibilityCriterion ;
+    skos:definition "Links funding opportunity content to a condition applicants must meet."@en .
+
+wsbc:hasExposureLimit a owl:ObjectProperty ;
+    rdfs:label "has exposure limit"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:HazardousSubstance wsbc:NoiseExposure wsbc:VibrationExposure ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ExposureLimit ;
+    skos:definition "Links a hazard to the exposure limit against which exposure to it is evaluated."@en .
+
+wsbc:hasJurisdictionOver a owl:ObjectProperty ;
+    rdfs:label "has jurisdiction over"@en ;
+    rdfs:domain wsbc:GovernmentAgency ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( wsbc:Employer wsbc:Industry ) ] ;
+    skos:definition "Links a government agency to the employers or industries over which it holds regulatory authority."@en .
+
+wsbc:hasLegislativeBasis a owl:ObjectProperty ;
+    rdfs:label "has legislative basis"@en ;
+    rdfs:domain wsbc:Policy ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Regulation ;
+    skos:definition "Links a policy to the legislative provision under which it is made or which it applies."@en .
+
+wsbc:hasMaintenanceRecord a owl:ObjectProperty ;
+    rdfs:label "has maintenance record"@en ;
+    rdfs:domain wsbc:Equipment ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:MaintenanceRecord ;
+    skos:definition "Links equipment to the maintenance and inspection records that must be kept for it."@en .
+
+wsbc:hasRatedCapacity a owl:ObjectProperty ;
+    rdfs:label "has rated capacity"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:AutomotiveLift wsbc:HoistingEquipment ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:RatedCapacity ;
+    skos:definition "Links equipment to its rated capacity."@en .
+
+wsbc:hasRight a owl:ObjectProperty ;
+    rdfs:label "has right"@en ;
+    rdfs:domain wsbc:Worker ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:WorkerRight ;
+    skos:definition "Links a worker to a right that the worker holds in the workplace."@en .
+
+wsbc:hasRiskLevel a owl:ObjectProperty ;
+    rdfs:label "has risk level"@en ;
+    rdfs:domain wsbc:WorkActivity ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:RiskLevel ;
+    skos:definition "Links a work activity to its risk classification."@en .
+
+wsbc:hearsAppeal a owl:ObjectProperty ;
+    rdfs:label "hears appeal"@en ;
+    rdfs:domain wsbc:AppealTribunal ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Appeal ;
+    skos:definition "Links the appeal tribunal to an appeal that it hears."@en .
+
+wsbc:holdsCertification a owl:ObjectProperty ;
+    rdfs:label "holds certification"@en ;
+    rdfs:domain wsbc:Worker ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Certification ;
+    skos:definition "Links a worker to a certification that the worker holds."@en .
+
+wsbc:hostedByOrganization a owl:ObjectProperty ;
+    rdfs:label "hosted by organization"@en ;
+    rdfs:domain wsbc:ResearchProject ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ResearchOrganization ;
+    skos:definition "Links a research project to the organization where it is carried out."@en .
+
+wsbc:imposesPenaltyOn a owl:ObjectProperty ;
+    rdfs:label "imposes penalty on"@en ;
+    rdfs:domain wsbc:AdministrativePenalty ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Employer ;
+    skos:definition "Links an administrative penalty to the employer on whom it is imposed."@en .
+
+wsbc:interpretsRegulation a owl:ObjectProperty ;
+    rdfs:label "interprets regulation"@en ;
+    rdfs:domain wsbc:Guideline ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Regulation ;
+    skos:definition "Links a guideline to the legislative provision that it explains or interprets."@en .
+
+wsbc:involvesExplosive a owl:ObjectProperty ;
+    rdfs:label "involves explosive"@en ;
+    rdfs:domain wsbc:BlastingOperation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Explosive ;
+    skos:definition "Links a blasting operation to an explosive used in it."@en .
+
+wsbc:involvesMaterial a owl:ObjectProperty ;
+    rdfs:label "involves material"@en ;
+    rdfs:domain wsbc:WorkActivity ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:HazardousSubstance ;
+    skos:definition "Links a work activity to a hazardous substance it handles or is near."@en .
+
+wsbc:isAbout a owl:ObjectProperty ;
+    rdfs:label "is about"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:DomainConcept ;
+    skos:definition "Links a piece of website content to a domain concept that it discusses."@en .
+
+wsbc:isBasedOnThresholdLimitValue a owl:ObjectProperty ;
+    rdfs:label "is based on threshold limit value"@en ;
+    rdfs:domain wsbc:ExposureLimit ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ThresholdLimitValue ;
+    skos:definition "Links an exposure limit to the threshold limit value from which it was adopted."@en .
+
+wsbc:isRecordedIn a owl:ObjectProperty ;
+    rdfs:label "is recorded in"@en ;
+    rdfs:domain wsbc:BlastingOperation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:BlastingLog ;
+    skos:definition "Links a blasting operation to the blasting log in which it is recorded."@en .
+
+wsbc:isResponsibleFor a owl:ObjectProperty ;
+    rdfs:label "is responsible for"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Employer wsbc:Owner wsbc:PrimeContractor wsbc:Supervisor wsbc:Supplier ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( wsbc:ControlMeasure wsbc:Equipment wsbc:WorkActivity ) ] ;
+    skos:definition "Links a duty holder to an activity, control measure or equipment that it must carry out or ensure is safe."@en .
+
+wsbc:issuedBy a owl:ObjectProperty ;
+    rdfs:label "issued by"@en ;
+    rdfs:domain wsbc:InspectionOrder ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:PreventionOfficer ;
+    skos:definition "Links an inspection order to the prevention officer who issues it."@en .
+
+wsbc:issuedDate a owl:DatatypeProperty ;
+    rdfs:label "issued date"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Guideline wsbc:Policy ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:date ;
+    skos:definition "The date on which a guideline or policy item was issued."@en .
+
+wsbc:limitUnit a owl:DatatypeProperty ;
+    rdfs:label "limit unit"@en ;
+    rdfs:domain wsbc:ExposureLimit ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The unit of measure in which an exposure limit is expressed, such as ppm or mg/m3."@en .
+
+wsbc:limitValue a owl:DatatypeProperty ;
+    rdfs:label "limit value"@en ;
+    rdfs:domain wsbc:ExposureLimit ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The numeric value of an exposure limit."@en .
+
+wsbc:makesClaim a owl:ObjectProperty ;
+    rdfs:label "makes claim"@en ;
+    rdfs:domain wsbc:Worker ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Claim ;
+    skos:definition "Links a worker to a claim that the worker makes for compensation."@en .
+
+wsbc:maximumDepthMetres a owl:DatatypeProperty ;
+    rdfs:label "maximum depth in metres"@en ;
+    rdfs:domain wsbc:DivingOperation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The maximum depth reached or permitted in a diving operation, in metres."@en .
+
+wsbc:meetsStandard a owl:ObjectProperty ;
+    rdfs:label "meets standard"@en ;
+    rdfs:domain wsbc:Equipment ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Standard ;
+    skos:definition "Links equipment or a system to a standard it must be designed or operated to meet."@en .
+
+wsbc:minimumDistanceMetres a owl:DatatypeProperty ;
+    rdfs:label "minimum distance in metres"@en ;
+    rdfs:domain wsbc:MinimumApproachDistance ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The minimum clearance distance, in metres, that applies to an approach limit."@en .
+
+wsbc:minimumLoadCapacityKilonewtons a owl:DatatypeProperty ;
+    rdfs:label "minimum load capacity in kilonewtons"@en ;
+    rdfs:domain wsbc:Anchor ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:decimal ;
+    skos:definition "The minimum ultimate load capacity, in kilonewtons, required for an anchor."@en .
+
+wsbc:operates a owl:ObjectProperty ;
+    rdfs:label "operates"@en ;
+    rdfs:domain wsbc:EquipmentOperator ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Equipment ;
+    skos:definition "Links an equipment operator to the equipment they operate."@en .
+
+wsbc:preparedBy a owl:ObjectProperty ;
+    rdfs:label "prepared by"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:AsbestosInventory wsbc:RiskAssessment wsbc:SafeWorkProcedure ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:QualifiedPerson ;
+    skos:definition "Links a risk assessment, procedure or inventory to the qualified person who prepares it."@en .
+
+wsbc:projectTitle a owl:DatatypeProperty ;
+    rdfs:label "project title"@en ;
+    rdfs:domain wsbc:ResearchProject ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The title of a research project."@en .
+
+wsbc:protectsAgainst a owl:ObjectProperty ;
+    rdfs:label "protects against"@en ;
+    rdfs:domain wsbc:PersonalProtectiveEquipment ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Hazard ;
+    skos:definition "Links protective equipment to a hazard it is intended to protect workers from."@en .
+
+wsbc:providedBySupplier a owl:ObjectProperty ;
+    rdfs:label "provided by supplier"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:HazardLabel wsbc:HazardousProduct wsbc:SafetyDataSheet ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Supplier ;
+    skos:definition "Links a hazardous product, label or safety data sheet to the supplier responsible for it."@en .
+
+wsbc:providesBenefit a owl:ObjectProperty ;
+    rdfs:label "provides benefit"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Claim wsbc:PersonalCoverage ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:CompensationBenefit ;
+    skos:definition "Links a claim or coverage to a benefit provided under it."@en .
+
+wsbc:publishedBy a owl:ObjectProperty ;
+    rdfs:label "published by"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Standard wsbc:ThresholdLimitValue ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:StandardsOrganization ;
+    skos:definition "Links a technical standard or exposure guideline value to the organization that publishes it."@en .
+
+wsbc:publishedOn a owl:DatatypeProperty ;
+    rdfs:label "published on"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:date ;
+    skos:definition "The date on which the content was published on the website."@en .
+
+wsbc:quotesRegulation a owl:ObjectProperty ;
+    rdfs:label "quotes regulation"@en ;
+    rdfs:domain wsbc:QuotedRegulation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Regulation ;
+    skos:definition "Links a quoted passage to the legislative provision whose text it reproduces."@en .
+
+wsbc:referencesStandard a owl:ObjectProperty ;
+    rdfs:label "references standard"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Standard ;
+    skos:definition "Links web content to a technical standard whose requirements it incorporates."@en .
+
+wsbc:requiresCertification a owl:ObjectProperty ;
+    rdfs:label "requires certification"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:WorkActivity wsbc:Worker ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Certification ;
+    skos:definition "Links a work activity or worker to a certification that is required."@en .
+
+wsbc:requiresCertificationBy a owl:ObjectProperty ;
+    rdfs:label "requires certification by"@en ;
+    rdfs:domain wsbc:Equipment ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:QualifiedPerson ;
+    skos:definition "Links equipment to the qualified person or engineer who must certify it."@en .
+
+wsbc:requiresEquipment a owl:ObjectProperty ;
+    rdfs:label "requires equipment"@en ;
+    rdfs:domain wsbc:WorkActivity ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Equipment ;
+    skos:definition "Links a work activity to equipment that must be used to carry it out."@en .
+
+wsbc:requiresExposureControlPlan a owl:ObjectProperty ;
+    rdfs:label "requires exposure control plan"@en ;
+    rdfs:domain wsbc:Hazard ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:ExposureControlPlan ;
+    skos:definition "Links a hazard to the exposure control plan required when workers may be exposed to it."@en .
+
+wsbc:requiresFallProtectionSystem a owl:ObjectProperty ;
+    rdfs:label "requires fall protection system"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:FallHazard wsbc:WorkActivity ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:FallProtectionSystem ;
+    skos:definition "Links a work activity or fall hazard to the fall protection system it requires."@en .
+
+wsbc:requiresFitTest a owl:ObjectProperty ;
+    rdfs:label "requires fit test"@en ;
+    rdfs:domain wsbc:Respirator ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:RespiratorFitTest ;
+    skos:definition "Links a respirator to the fit test required before a worker uses it."@en .
+
+wsbc:requiresHearingTest a owl:ObjectProperty ;
+    rdfs:label "requires hearing test"@en ;
+    rdfs:domain wsbc:Employer ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:HearingTest ;
+    skos:definition "Links an employer to hearing tests it must provide to exposed workers."@en .
+
+wsbc:requiresInspection a owl:ObjectProperty ;
+    rdfs:label "requires inspection"@en ;
+    rdfs:domain wsbc:Equipment ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:EquipmentInspection ;
+    skos:definition "Links equipment to the inspection that must be carried out before or during use."@en .
+
+wsbc:requiresLabel a owl:ObjectProperty ;
+    rdfs:label "requires label"@en ;
+    rdfs:domain wsbc:HazardousProduct ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:HazardLabel ;
+    skos:definition "Links a hazardous product to a label that it must carry."@en .
+
+wsbc:requiresNoticeOfProject a owl:ObjectProperty ;
+    rdfs:label "requires notice of project"@en ;
+    rdfs:domain wsbc:WorkActivity ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:NoticeOfProject ;
+    skos:definition "Links a work activity to the notice of project that must be submitted to the Board."@en .
+
+wsbc:requiresPersonalProtectiveEquipment a owl:ObjectProperty ;
+    rdfs:label "requires personal protective equipment"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:WebContent wsbc:WorkActivity ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:PersonalProtectiveEquipment ;
+    skos:definition "Links content or a work activity to personal protective equipment it requires workers to use."@en .
+
+wsbc:requiresProcedure a owl:ObjectProperty ;
+    rdfs:label "requires procedure"@en ;
+    rdfs:domain wsbc:WorkActivity ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( wsbc:EmergencyProcedure wsbc:SafeWorkProcedure ) ] ;
+    skos:definition "Links a work activity to a written safe work or emergency procedure it requires."@en .
+
+wsbc:requiresRiskAssessment a owl:ObjectProperty ;
+    rdfs:label "requires risk assessment"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Guideline wsbc:Policy wsbc:Regulation ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:RiskAssessment ;
+    skos:definition "Links a regulatory or policy provision to a risk assessment it requires."@en .
+
+wsbc:requiresSafetyDataSheet a owl:ObjectProperty ;
+    rdfs:label "requires safety data sheet"@en ;
+    rdfs:domain wsbc:HazardousProduct ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:SafetyDataSheet ;
+    skos:definition "Links a hazardous product to the safety data sheet that it must have."@en .
+
+wsbc:requiresTraining a owl:ObjectProperty ;
+    rdfs:label "requires training"@en ;
+    rdfs:domain [ a owl:Class ;
+            owl:unionOf ( wsbc:Equipment wsbc:HazardousProduct wsbc:WorkActivity wsbc:Worker ) ] ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:WorkerTraining ;
+    skos:definition "Links a work activity, equipment, product or worker role to the training needed for safe work."@en .
+
+wsbc:retentionPeriodYears a owl:DatatypeProperty ;
+    rdfs:label "retention period in years"@en ;
+    rdfs:domain wsbc:Record ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:integer ;
+    skos:definition "The number of years a record must be kept."@en .
+
+wsbc:retiredDate a owl:DatatypeProperty ;
+    rdfs:label "retired date"@en ;
+    rdfs:domain wsbc:RetiredGuideline ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:date ;
+    skos:definition "The date on which a guideline was retired."@en .
+
+wsbc:sectionNumber a owl:DatatypeProperty ;
+    rdfs:label "section number"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The official number of a legislative section, guideline or policy item, such as 4.9, G4.9 or D3-115-1."@en .
+
+wsbc:sourceUrl a owl:DatatypeProperty ;
+    rdfs:label "source URL"@en ;
+    rdfs:domain wsbc:WebContent ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:anyURI ;
+    skos:definition "The web address on worksafebc.com where the content is published."@en .
+
+wsbc:specifiesAcceptableStandard a owl:ObjectProperty ;
+    rdfs:label "specifies acceptable standard"@en ;
+    rdfs:domain wsbc:Guideline ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range [ a owl:Class ;
+            owl:unionOf ( wsbc:AcceptableStandard wsbc:AlternateStandard ) ] ;
+    skos:definition "Links a guideline to a standard that WorkSafeBC accepts as an alternative means of compliance."@en .
+
+wsbc:standardDesignation a owl:DatatypeProperty ;
+    rdfs:label "standard designation"@en ;
+    rdfs:domain wsbc:Standard ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range xsd:string ;
+    skos:definition "The code identifying a technical standard, such as CSA Z94.4."@en .
+
+wsbc:studiesHazard a owl:ObjectProperty ;
+    rdfs:label "studies hazard"@en ;
+    rdfs:domain wsbc:ResearchProject ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Hazard ;
+    skos:definition "Links a research project to a hazard it investigates."@en .
+
+wsbc:supervisedBy a owl:ObjectProperty ;
+    rdfs:label "supervised by"@en ;
+    rdfs:domain wsbc:DivingOperation ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:DivingSupervisor ;
+    skos:definition "Links a diving operation to the diving supervisor who directs it."@en .
+
+wsbc:supervises a owl:ObjectProperty ;
+    rdfs:label "supervises"@en ;
+    rdfs:domain wsbc:Supervisor ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:Worker ;
+    skos:definition "Links a supervisor to the workers under their supervision."@en .
+
+wsbc:usesEnergyIsolatingDevice a owl:ObjectProperty ;
+    rdfs:label "uses energy isolating device"@en ;
+    rdfs:domain wsbc:LockoutProcedure ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:range wsbc:EnergyIsolatingDevice ;
+    skos:definition "Links a lockout procedure to the energy isolating devices it requires to be locked out."@en .
+
+wsbc:AcceptableStandard a owl:Class ;
+    rdfs:label "acceptable standard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Standard ;
+    skos:definition "A standard that the Board accepts as an alternative means of complying with the legislation."@en .
+
+wsbc:AdministrativePenalty a owl:Class ;
+    rdfs:label "administrative penalty"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A monetary penalty WorkSafeBC may apply to an employer for failing to comply with a legal duty."@en .
+
+wsbc:AirborneContaminant a owl:Class ;
+    rdfs:label "airborne contaminant"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A harmful substance present in workplace air, such as a vapour, dust or fume, that can expose workers."@en .
+
+wsbc:AlternateStandard a owl:Class ;
+    rdfs:label "alternate standard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Standard ;
+    skos:definition "A technical standard accepted by WorkSafeBC as an alternative to the standard named in the regulation."@en .
+
+wsbc:Anchor a owl:Class ;
+    rdfs:label "anchor"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A secure point or device to which rope access or fall protection equipment is attached."@en .
+
+wsbc:AppealTribunal a owl:Class ;
+    rdfs:label "appeal tribunal"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "The independent Workers' Compensation Appeal Tribunal that hears appeals of review decisions and certain other Board decisions."@en .
+
+wsbc:AsbestosInventory a owl:Class ;
+    rdfs:label "asbestos inventory"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A record of the asbestos-containing materials in a workplace, including sample details and locations."@en .
+
+wsbc:AutomotiveLift a owl:Class ;
+    rdfs:label "automotive lift"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Equipment used to raise vehicles so that work can be performed on or under them."@en .
+
+wsbc:BlastingLog a owl:Class ;
+    rdfs:label "blasting log"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A record of preblast loading details and postblast examination results kept for a blasting operation."@en .
+
+wsbc:BoardDecision a owl:Class ;
+    rdfs:label "Board decision"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A determination or order made by WorkSafeBC that may be subject to review or appeal."@en .
+
+wsbc:ClassificationUnit a owl:Class ;
+    rdfs:label "classification unit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Industry ;
+    skos:definition "A WorkSafeBC grouping of employers by industry activity used for assessment and prevention purposes."@en .
+
+wsbc:ConfinedSpace a owl:Class ;
+    rdfs:label "confined space"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Workplace ;
+    skos:definition "An area not designed for continuous human occupancy that a worker can enter and that has restricted means of entry or exit."@en .
+
+wsbc:Contractor a owl:Class ;
+    rdfs:label "contractor"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "A person or organization engaged to perform tasks or services for another organization."@en .
+
+wsbc:DivingSupervisor a owl:Class ;
+    rdfs:label "diving supervisor"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Supervisor ;
+    skos:definition "A person who directs a diving operation, including hazard evaluation, planning and control of the dive."@en .
+
+wsbc:EligibilityCriterion a owl:Class ;
+    rdfs:label "eligibility criterion"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A condition that an applicant must meet to qualify for a funding opportunity."@en .
+
+wsbc:EmergencyProcedure a owl:Class ;
+    rdfs:label "emergency procedure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A planned set of actions for responding to an emergency such as rescue or evacuation."@en .
+
+wsbc:EnergyIsolatingDevice a owl:Class ;
+    rdfs:label "energy isolating device"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A device that physically prevents the transmission or release of an energy source to machinery or equipment."@en .
+
+wsbc:EquipmentInspection a owl:Class ;
+    rdfs:label "equipment inspection"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "An examination or test of equipment and its safety devices to detect defects before or during use."@en .
+
+wsbc:ExposureControlPlan a owl:Class ;
+    rdfs:label "exposure control plan"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A documented plan to eliminate or minimize worker exposure to a hazard."@en .
+
+wsbc:FallHazard a owl:Class ;
+    rdfs:label "fall hazard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A condition at a workplace that may cause a worker to fall from a height."@en .
+
+wsbc:FallProtectionEquipment a owl:Class ;
+    rdfs:label "fall protection equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "Personal equipment such as lanyards, harnesses and ropes used to prevent or limit a fall from height."@en .
+
+wsbc:GovernmentAgency a owl:Class ;
+    rdfs:label "government agency"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "A federal or provincial public body that administers legislation and may hold jurisdiction over workplaces."@en .
+
+wsbc:HearingTest a owl:Class ;
+    rdfs:label "hearing test"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "An audiometric test of a worker's hearing used to detect occupational hearing loss."@en .
+
+wsbc:IncidentInvestigation a owl:Class ;
+    rdfs:label "incident investigation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "An inquiry into the causes of a workplace incident, followed by a report and corrective action."@en .
+
+wsbc:InspectionOrder a owl:Class ;
+    rdfs:label "inspection order"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A written direction from a prevention officer requiring correction of a violation or unsafe condition."@en .
+
+wsbc:Machinery a owl:Class ;
+    rdfs:label "machinery"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A machine used in a workplace that may be started, serviced or maintained by workers."@en .
+
+wsbc:MaintenanceRecord a owl:Class ;
+    rdfs:label "maintenance record"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A record of an item of equipment's identity, use, inspection, damage and maintenance history."@en .
+
+wsbc:MinimumApproachDistance a owl:Class ;
+    rdfs:label "minimum approach distance"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "The minimum separation to be maintained between workers or objects and exposed energized electrical conductors."@en .
+
+wsbc:NoiseExposure a owl:Class ;
+    rdfs:label "noise exposure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "Exposure of a worker to noise at a level and duration that may be compared against exposure limits."@en .
+
+wsbc:NoticeOfProject a owl:Class ;
+    rdfs:label "notice of project"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A written notice that must be given to the Board before work begins on specified projects."@en .
+
+wsbc:OccupationalDisease a owl:Class ;
+    rdfs:label "occupational disease"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HealthEffect ;
+    skos:definition "An illness or condition that develops over time because of work conditions or exposures."@en .
+
+wsbc:PersonalCoverage a owl:Class ;
+    rdfs:label "personal coverage"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "Optional coverage that a self-employed person purchases to be eligible for compensation benefits."@en .
+
+wsbc:ProtectiveStructure a owl:Class ;
+    rdfs:label "protective structure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A structure fitted to mobile equipment to protect the operator from hazards such as overturning or falling objects."@en .
+
+wsbc:RatedCapacity a owl:Class ;
+    rdfs:label "rated capacity"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "The maximum load that equipment such as a crane is designed to lift or carry in a given configuration."@en .
+
+wsbc:ResearchPriority a owl:Class ;
+    rdfs:label "research priority"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A topic area identified by WorkSafeBC as important for occupational health and safety research funding."@en .
+
+wsbc:RespiratorFitTest a owl:Class ;
+    rdfs:label "respirator fit test"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "A procedure that verifies that a respirator facepiece seals properly against the wearer's face."@en .
+
+wsbc:RetiredGuideline a owl:Class ;
+    rdfs:label "retired guideline"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Guideline ;
+    skos:definition "A guideline that has been withdrawn and is no longer in effect."@en .
+
+wsbc:Risk a owl:Class ;
+    rdfs:label "risk"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "The chance of injury or occupational disease arising from a hazard."@en .
+
+wsbc:RiskLevel a owl:Class ;
+    rdfs:label "risk level"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Risk ;
+    skos:definition "A classification of low, moderate or high risk applied to a work activity or workplace."@en .
+
+wsbc:StandardsOrganization a owl:Class ;
+    rdfs:label "standards organization"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "A body that develops and publishes technical standards."@en .
+
+wsbc:VentilationSystem a owl:Class ;
+    rdfs:label "ventilation system"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A system of local exhaust, supply and make-up air that controls airborne contaminants and air quality in a workplace."@en .
+
+wsbc:VibrationExposure a owl:Class ;
+    rdfs:label "vibration exposure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "Exposure of a worker to hand-arm or whole-body vibration from tools, equipment or vehicles."@en .
+
+wsbc:WorkerOccupation a owl:Class ;
+    rdfs:label "worker occupation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A type of job or worker group, such as healthcare workers or fallers, studied or addressed in content."@en .
+
+wsbc:WorkerRight a owl:Class ;
+    rdfs:label "worker right"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "An entitlement of workers in the workplace, such as the right to know about hazards or refuse unsafe work."@en .
+
+wsbc:WorkerTraining a owl:Class ;
+    rdfs:label "worker instruction and training"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "Instruction and training given to workers on hazards, procedures, equipment and controls."@en .
+
+wsbc:WorkplaceInspection a owl:Class ;
+    rdfs:label "workplace inspection"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "An examination of a workplace by a prevention officer to determine compliance with legislation."@en .
+
+wsbc:Appeal a owl:Class ;
+    rdfs:label "appeal"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "A proceeding in which a party asks the appeal tribunal to review a decision of the Board."@en .
+
+wsbc:AwardRecipient a owl:Class ;
+    rdfs:label "award recipient"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A person or student who has been granted a research award or fellowship."@en .
+
+wsbc:BlastingOperation a owl:Class ;
+    rdfs:label "blasting operation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "A work activity in which explosives are used to break rock, fall trees, control avalanches or demolish structures."@en .
+
+wsbc:Claim a owl:Class ;
+    rdfs:label "claim"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A request by an injured worker or dependant for workers' compensation coverage and benefits."@en .
+
+wsbc:Crane a owl:Class ;
+    rdfs:label "crane"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HoistingEquipment ;
+    skos:definition "A hoisting machine with a boom or bridge used to lift and move loads."@en .
+
+wsbc:DivingOperation a owl:Class ;
+    rdfs:label "diving operation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkActivity ;
+    skos:definition "An occupational activity in which one or more divers work underwater."@en .
+
+wsbc:EquipmentOperator a owl:Class ;
+    rdfs:label "equipment operator"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Worker ;
+    skos:definition "A worker who operates equipment or machinery and may be required to hold training or certification."@en .
+
+wsbc:Explosive a owl:Class ;
+    rdfs:label "explosive"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A material or device designed to produce an explosion or initiate one, such as a detonator or detonating cord."@en .
+
+wsbc:HazardousAtmosphere a owl:Class ;
+    rdfs:label "hazardous atmosphere"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "An atmosphere that is oxygen deficient or contains flammable, toxic or contaminant concentrations that may endanger workers."@en .
+
+wsbc:LaboratoryEquipment a owl:Class ;
+    rdfs:label "laboratory equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Apparatus and instruments used in a laboratory, such as centrifuges and fume hoods."@en .
+
+wsbc:LockoutProcedure a owl:Class ;
+    rdfs:label "lockout procedure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A prescribed set of steps for isolating and locking out energy sources before work on machinery or equipment."@en .
+
+wsbc:MobileEquipment a owl:Class ;
+    rdfs:label "mobile equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Powered equipment that moves or can be moved about a workplace, such as lift trucks or excavators."@en .
+
+wsbc:Owner a owl:Class ;
+    rdfs:label "owner"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "A person who owns or holds an interest in a workplace and may engage a prime contractor."@en .
+
+wsbc:PreventionOfficer a owl:Class ;
+    rdfs:label "prevention officer"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A WorkSafeBC officer who inspects workplaces, investigates incidents and enforces occupational health and safety requirements."@en .
+
+wsbc:PrimeContractor a owl:Class ;
+    rdfs:label "prime contractor"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "The person who agrees with the owner to coordinate health and safety activities at a multiple-employer workplace."@en .
+
+wsbc:ResearchOrganization a owl:Class ;
+    rdfs:label "research organization"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Organization ;
+    skos:definition "An institution, such as a university or institute, that carries out or administers a funded research project."@en .
+
+wsbc:Respirator a owl:Class ;
+    rdfs:label "respirator"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonalProtectiveEquipment ;
+    skos:definition "A device worn over the airway to protect a worker from airborne contaminants or oxygen-deficient atmospheres."@en .
+
+wsbc:RiskAssessment a owl:Class ;
+    rdfs:label "risk assessment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "An evaluation of a material, work activity or condition and its potential for harm to workers."@en .
+
+wsbc:SafeWorkProcedure a owl:Class ;
+    rdfs:label "safe work procedure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:ControlMeasure ;
+    skos:definition "A written procedure that workers must follow when performing specified work."@en .
+
+wsbc:SafetyDataSheet a owl:Class ;
+    rdfs:label "safety data sheet"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A standardized document giving detailed information on a hazardous product's hazards, safe use and emergency measures."@en .
+
+wsbc:Supplier a owl:Class ;
+    rdfs:label "supplier"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "A party that provides hazardous products or equipment to workplaces and is responsible for labels and safety data sheets."@en .
+
+wsbc:ThresholdLimitValue a owl:Class ;
+    rdfs:label "threshold limit value"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A recommended airborne exposure guideline value for a chemical substance published by the American Conference of Governmental Industrial Hygienists."@en .
+
+wsbc:WorkPlatform a owl:Class ;
+    rdfs:label "work platform"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "An elevated surface or suspended device on which a worker performs tasks."@en .
+
+wsbc:WorkplaceInjury a owl:Class ;
+    rdfs:label "workplace injury"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HealthEffect ;
+    skos:definition "Physical harm suffered by a worker as a result of work, which may require first aid or medical treatment."@en .
+
+wsbc:CompensationBenefit a owl:Class ;
+    rdfs:label "compensation benefit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A service or payment provided to an injured worker or dependant under an accepted claim."@en .
+
+wsbc:HealthEffect a owl:Class ;
+    rdfs:label "health effect"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A harmful physical or health outcome in a worker that results from work or exposure to a hazard."@en .
+
+wsbc:Industry a owl:Class ;
+    rdfs:label "industry"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A classification of employers by type of business activity."@en .
+
+wsbc:QualifiedPerson a owl:Class ;
+    rdfs:label "qualified person"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A person with the knowledge, training and experience to test, assess or certify equipment, conditions or procedures."@en .
+
+wsbc:QuotedRegulation a owl:Class ;
+    rdfs:label "Quoted regulation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WebContent ;
+    skos:definition "A passage of legislative text reproduced inside another page, such as the regulatory excerpt in a guideline, rather than the authoritative legislative page itself."@en .
+
+wsbc:Supervisor a owl:Class ;
+    rdfs:label "supervisor"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "A person with authority over workers who is responsible for directing their work and ensuring safe practices."@en .
+
+wsbc:Certification a owl:Class ;
+    rdfs:label "certification"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A formal credential attesting that a person meets requirements to perform specified work or operate equipment."@en .
+
+wsbc:HazardLabel a owl:Class ;
+    rdfs:label "hazard label"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Record ;
+    skos:definition "A label applied to a hazardous product or its container to communicate its identity and hazards."@en .
+
+wsbc:HazardousProduct a owl:Class ;
+    rdfs:label "hazardous product"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:HazardousSubstance ;
+    skos:definition "A product or material that meets the classification criteria for a physical or health hazard class."@en .
+
+wsbc:HoistingEquipment a owl:Class ;
+    rdfs:label "hoisting equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Equipment used to lift and lower loads, such as cranes, hoists and boom trucks."@en .
+
+wsbc:ResearchGrantAward a owl:Class ;
+    rdfs:label "research grant award"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A funding award given to a recipient for a research project on occupational health and safety."@en .
+
+wsbc:Safeguard a owl:Class ;
+    rdfs:label "safeguard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A guard, safety device, barrier, warning sign or other means that protects workers from hazards."@en .
+
+wsbc:Regulation a owl:Class ;
+    rdfs:label "Regulation"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WebContent ;
+    skos:definition "Legislative text as published by WorkSafeBC, such as a part or section of the Occupational Health and Safety Regulation or the Workers Compensation Act."@en .
+
+wsbc:Employer a owl:Class ;
+    rdfs:label "employer"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WorkplaceRole ;
+    skos:definition "A person or organization that employs workers and holds duties under occupational health and safety and compensation legislation."@en .
+
+wsbc:Policy a owl:Class ;
+    rdfs:label "Policy"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WebContent ;
+    skos:definition "A policy of the WorkSafeBC Board of Directors, such as a prevention, compensation or assessment policy, that governs how WorkSafeBC applies the legislation."@en .
+
+wsbc:Standard a owl:Class ;
+    rdfs:label "standard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A published technical standard or code, such as a CSA or ANSI standard, referenced for equipment or practices."@en .
+
+wsbc:Workplace a owl:Class ;
+    rdfs:label "workplace"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A place where a worker is or is likely to be engaged in work."@en .
+
+wsbc:ExposureLimit a owl:Class ;
+    rdfs:label "exposure limit"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A prescribed maximum level or duration of exposure to a hazardous agent that is allowed for workers."@en .
+
+wsbc:FallProtectionSystem a owl:Class ;
+    rdfs:label "fall protection system"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "A system of equipment and measures that prevents or arrests a worker's fall from height."@en .
+
+wsbc:Guideline a owl:Class ;
+    rdfs:label "Guideline"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WebContent ;
+    skos:definition "A WorkSafeBC occupational health and safety guideline that explains or interprets how legislation applies; it is not itself law."@en .
+
+wsbc:ResearchProject a owl:Class ;
+    rdfs:label "research project"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "A funded investigation of an occupational health and safety topic carried out by a researcher."@en .
+
+wsbc:WorkplaceRole a owl:Class ;
+    rdfs:label "workplace role"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A role such as employer, owner, supervisor or prime contractor that carries specific duties under occupational health and safety legislation."@en .
+
+wsbc:GeneralSiteInformation a owl:Class ;
+    rdfs:label "General site information"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:WebContent ;
+    skos:definition "Website content that is not legislation, a guideline or a policy, such as service descriptions, how-to pages, news and contact information."@en .
+
+wsbc:PersonalProtectiveEquipment a owl:Class ;
+    rdfs:label "personal protective equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Equipment ;
+    skos:definition "Equipment or clothing worn by a worker to protect against a hazard."@en .
+
+wsbc:Organization a owl:Class ;
+    rdfs:label "organization"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A body, institution or group of people that acts in the occupational health and safety or compensation system."@en .
+
+wsbc:PersonRole a owl:Class ;
+    rdfs:label "person or role"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A person, or the role a person holds, in relation to work, safety or compensation, such as a duty holder, worker type or officer."@en .
+
+wsbc:HazardousSubstance a owl:Class ;
+    rdfs:label "hazardous substance"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Hazard ;
+    skos:definition "A chemical, biological or other substance that can harm the health or safety of workers."@en .
+
+wsbc:Record a owl:Class ;
+    rdfs:label "record or required document"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A document or record that a duty holder must prepare, keep or submit, such as a notice, inventory or log."@en .
+
+wsbc:ControlMeasure a owl:Class ;
+    rdfs:label "control measure"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A means of eliminating or reducing exposure to a hazard, such as removal, enclosure or substitution."@en .
+
+wsbc:Activity a owl:Class ;
+    rdfs:label "activity"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A task, operation, process or procedure carried out by workers, employers or WorkSafeBC."@en .
+
+wsbc:WebContent a owl:Class ;
+    rdfs:label "Web content"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf owl:Thing ;
+    owl:disjointWith wsbc:DomainConcept ;
+    skos:definition "Any page, or distinct passage of a page, published on the worksafebc.com website."@en .
+
+wsbc:Hazard a owl:Class ;
+    rdfs:label "hazard"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A source of potential harm or adverse health effect to workers in a workplace."@en .
+
+wsbc:WorkActivity a owl:Class ;
+    rdfs:label "work activity"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:Activity ;
+    skos:definition "A task or operation carried out by workers that may be classified by its level of risk."@en .
+
+wsbc:Worker a owl:Class ;
+    rdfs:label "worker"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:PersonRole ;
+    skos:definition "A person who performs work for an employer and is protected by occupational health and safety and compensation legislation."@en .
+
+wsbc:DomainConcept a owl:Class ;
+    rdfs:label "Domain concept"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf owl:Thing ;
+    skos:definition "A real-world thing, role, activity or condition that website content is about, such as a hazard, a worker role or a piece of equipment."@en .
+
+wsbc:Equipment a owl:Class ;
+    rdfs:label "equipment"@en ;
+    rdfs:isDefinedBy <https://example.org/semantica-ke/site/draft-b> ;
+    rdfs:subClassOf wsbc:DomainConcept ;
+    skos:definition "A tool, machine, device or other apparatus used by workers at a workplace."@en .
+
+<https://example.org/semantica-ke/site/draft-b> a owl:Ontology ;
+    rdfs:label "WorkSafeBC Website Ontology (draft)"@en ;
+    dcterms:created "2026-12-02"^^xsd:date ;
+    dcterms:source <https://www.worksafebc.com/> ;
+    dcterms:title "WorkSafeBC Website Ontology (draft)"@en ;
+    rdfs:comment "Draft ontology derived from the HTML content of worksafebc.com (PDFs and PDF wrapper pages excluded). Keeps regulations, quoted regulations, guidelines, policies and general site information as distinct classes. Terms were proposed by a language model and need expert review."@en ;
+    owl:versionInfo "0.1.0" .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( wsbc:Regulation wsbc:QuotedRegulation wsbc:Guideline wsbc:Policy wsbc:GeneralSiteInformation ) .
+

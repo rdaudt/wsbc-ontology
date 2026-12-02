@@ -1,0 +1,9 @@
+scrapy>=2.13
+trafilatura>=2.0
+beautifulsoup4>=4.12
+lxml>=5.0
+rdflib>=7.0
+anthropic>=0.40
+pyyaml>=6.0
+pylode>=3.0
+openpyxl>=3.1

@@ -1,0 +1,85 @@
+# Pipeline configuration for the worksafebc.com draft ontology.
+# Paths are relative to this file's folder.
+
+data_dir: data
+
+crawl:
+  sitemap: https://www.worksafebc.com/sitemap.xml
+  # Extra entry points. The regulation, guideline and policy pages are not all
+  # in the sitemap, so the spider also starts here and follows internal links.
+  seeds:
+    - https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation
+    - https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-guidelines
+    - https://www.worksafebc.com/en/law-policy/occupational-health-safety/searchable-ohs-regulation/ohs-policies
+    - https://www.worksafebc.com/en/law-policy/claims-rehabilitation/compensation-policies
+    - https://www.worksafebc.com/en/law-policy
+  allowed_domain: www.worksafebc.com
+  # Only follow URLs whose path starts with one of these.
+  # /resources/ links redirect to /en/resources/ pages that are mostly PDF downloads
+  # (the RSCM policy chapters are PDF-only), so /resources/ is deliberately not followed.
+  allowed_path_prefixes: ["/en/"]
+  # File extensions never downloaded (PDFs and other non-HTML assets).
+  skip_extensions: [pdf, doc, docx, xls, xlsx, ppt, pptx, zip, jpg, jpeg, png, gif, svg, mp4, mp3, wav, csv, xml, ics, ashx]  # .ashx = PDF wrapper pages
+  # Paths disallowed by robots.txt are also obeyed automatically.
+  download_delay_seconds: 1.0
+  concurrent_requests: 4
+  user_agent: "wsbc-ontology-research-crawler (contact: you@example.org)"
+
+extract:
+  # A page counts as a "PDF wrapper" (and is excluded) when its main text is
+  # shorter than min_words AND at least min_pdf_links links point to PDFs.
+  pdf_wrapper:
+    min_words: 150
+    min_pdf_links: 1
+    # A short page whose text says the content is a PDF download is also a wrapper
+    # (e.g. RSCM chapters: 'select the "Download PDF" button'; resource pages: 'File type: PDF').
+    text_patterns:
+      - 'download\s+(this\s+|the\s+)?(chapter|pdf)'
+      - 'file\s+type:\s*pdf'
+  # CSS selectors for blocks that may hold quoted legislation.
+  quote_selectors: ["blockquote"]
+  # Ordered rules: first matching regex (on URL path) sets the document type.
+  # Anything unmatched is general_site_information.
+  doc_type_rules:
+    - type: regulation
+      pattern: "/searchable-ohs-regulation/ohs-regulation/"
+    - type: regulation          # Workers Compensation Act text; change to a new type if you want Acts separate
+      pattern: "/searchable-ohs-regulation/workers-compensation-act/"
+    - type: regulation          # other regulations published under the same section
+      pattern: "/searchable-ohs-regulation/other-ohs-legislation/(online-platform-workers-regulation|time-period-review-regulation|ohs-citations-regulation)"
+    - type: guideline
+      pattern: "/searchable-ohs-regulation/ohs-guidelines/"
+    - type: policy
+      pattern: "/searchable-ohs-regulation/ohs-policies/"
+    - type: policy
+      pattern: "/law-policy/claims-rehabilitation/compensation-policies"
+    # Archive pages that are not Board policies; must come before the rule below.
+    - type: general_site_information
+      pattern: "/law-and-policy-archives(/(reports|practice-archives|workers-compensation-reporter-decisions))?$"
+    - type: policy
+      pattern: "/law-policy/.*polic(y|ies)-(manual|archives)"
+    - type: policy
+      pattern: "/law-policy/assessment-policies"
+
+propose:
+  model: claude-sonnet-5-5           # override with env ANTHROPIC_MODEL
+  sample_pages_per_type:             # how many pages per type are sent to the LLM
+    regulation: 40
+    guideline: 40
+    policy: 30
+    general_site_information: 60
+  chunk_chars: 12000
+  max_chunks_per_page: 3
+  # How many of the most frequent candidates go into the consolidation pass.
+  max_candidate_classes: 250
+  max_candidate_properties: 200
+  # Target size of the final draft.
+  target_classes: 120
+  target_properties: 80
+
+ontology:
+  base_iri: "https://example.org/semantica-ke/site/draft-b#"
+  ontology_iri: "https://example.org/semantica-ke/site/draft-b"
+  prefix: wsbc
+  title: "WorkSafeBC Website Ontology (draft)"
+  version: "0.1.0"
