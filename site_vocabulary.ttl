@@ -1,0 +1,96 @@
+@prefix ohs: <https://example.org/semantica-ke/site/v0.2#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+<https://example.org/semantica-ke/site/v0.2> a owl:Ontology ;
+    owl:versionInfo "0.2-draft" .
+
+ohs:Statement a owl:Class .
+ohs:WorkplaceRole a owl:Class .
+ohs:Action a owl:Class .
+ohs:Hazard a owl:Class .
+ohs:Control a owl:Class .
+ohs:Procedure a owl:Class .
+ohs:Condition a owl:Class .
+ohs:Exception a owl:Class .
+ohs:Provision a owl:Class .
+
+ohs:hasActor a owl:ObjectProperty ;
+    rdfs:domain ohs:Statement ; rdfs:range ohs:WorkplaceRole .
+ohs:hasAction a owl:ObjectProperty ;
+    rdfs:domain ohs:Statement ; rdfs:range ohs:Action .
+ohs:hasCondition a owl:ObjectProperty ;
+    rdfs:domain ohs:Statement ; rdfs:range ohs:Condition .
+ohs:hasException a owl:ObjectProperty ;
+    rdfs:domain ohs:Statement ; rdfs:range ohs:Exception .
+ohs:addressesHazard a owl:ObjectProperty ;
+    rdfs:domain ohs:Action ; rdfs:range ohs:Hazard .
+ohs:usesControl a owl:ObjectProperty ;
+    rdfs:domain ohs:Action ; rdfs:range ohs:Control .
+ohs:partOfProcedure a owl:ObjectProperty ;
+    rdfs:domain ohs:Action ; rdfs:range ohs:Procedure .
+ohs:citesProvision a owl:ObjectProperty ;
+    rdfs:domain ohs:Statement ; rdfs:range ohs:Provision .
+
+ohs:Organization a owl:Class .
+ohs:Service a owl:Class .
+ohs:Program a owl:Class .
+ohs:Benefit a owl:Class .
+ohs:Coverage a owl:Class .
+ohs:WorkplaceEvent a owl:Class .
+ohs:Document a owl:Class .
+ohs:Premium a owl:Class .
+ohs:Training a owl:Class .
+ohs:Credential a owl:Class .
+ohs:Decision a owl:Class .
+ohs:ServiceChannel a owl:Class .
+ohs:Location a owl:Class .
+ohs:Topic a owl:Class .
+ohs:Claim a owl:Class .
+
+ohs:provides a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Service .
+ohs:administers a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Program .
+ohs:supportsAudience a owl:ObjectProperty ;
+    rdfs:domain ohs:Service ; rdfs:range ohs:WorkplaceRole .
+ohs:supportsProcess a owl:ObjectProperty ;
+    rdfs:domain ohs:Service ; rdfs:range ohs:Procedure .
+ohs:deliversBenefit a owl:ObjectProperty ;
+    rdfs:domain ohs:Program ; rdfs:range ohs:Benefit .
+ohs:supportsRecovery a owl:ObjectProperty ;
+    rdfs:domain ohs:Program ; rdfs:range ohs:Action .
+ohs:coversEvent a owl:ObjectProperty ;
+    rdfs:domain ohs:Coverage ; rdfs:range ohs:WorkplaceEvent .
+ohs:requiresSubmission a owl:ObjectProperty ;
+    rdfs:domain ohs:Procedure ; rdfs:range ohs:Document .
+ohs:acceptsApplication a owl:ObjectProperty ;
+    rdfs:domain ohs:Program ; rdfs:range ohs:Document .
+ohs:hasStep a owl:ObjectProperty ;
+    rdfs:domain ohs:Procedure ; rdfs:range ohs:Action .
+ohs:providesCoverage a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Coverage .
+ohs:hasPremium a owl:ObjectProperty ;
+    rdfs:domain ohs:Coverage ; rdfs:range ohs:Premium .
+ohs:offersTraining a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Training .
+ohs:awardsCredential a owl:ObjectProperty ;
+    rdfs:domain ohs:Training ; rdfs:range ohs:Credential .
+ohs:publishesResource a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Document .
+ohs:describesProcess a owl:ObjectProperty ;
+    rdfs:domain ohs:Document ; rdfs:range ohs:Procedure .
+ohs:hasReviewProcess a owl:ObjectProperty ;
+    rdfs:domain ohs:Decision ; rdfs:range ohs:Procedure .
+ohs:reviewsDecision a owl:ObjectProperty ;
+    rdfs:domain ohs:Procedure ; rdfs:range ohs:Decision .
+ohs:isAvailableChannel a owl:ObjectProperty ;
+    rdfs:domain ohs:Service ; rdfs:range ohs:ServiceChannel .
+ohs:operatesLocation a owl:ObjectProperty ;
+    rdfs:domain ohs:Organization ; rdfs:range ohs:Location .
+ohs:relatesToTopic a owl:ObjectProperty ;
+    rdfs:domain ohs:Document ; rdfs:range ohs:Topic .
+ohs:concernsClaim a owl:ObjectProperty ;
+    rdfs:domain ohs:Decision ; rdfs:range ohs:Claim .
+ohs:resultsFromEvent a owl:ObjectProperty ;
+    rdfs:domain ohs:Claim ; rdfs:range ohs:WorkplaceEvent .
